@@ -1,5 +1,5 @@
 # 💫 About Me:
-A motivated learner exploring the world of software development. Interested in building practical applications, learning new technologies, and growing as a developer step by step
+A motivated learner exploring the world of software development. Interested in building practical applications, learning new technologies, and growing as a developer step by step.
 
 
 ## 🌐 Socials:
